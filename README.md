@@ -51,4 +51,4 @@ The Pi outputs a 720p30 livestream to YouTube via `rpicam-vid` piped directly to
 
 ## License
 
-MIT — see LICENSE file. Fork it, fund it, plant beside it.
+MIT — see LICENSE file. Fork it, fund it, build your own.
