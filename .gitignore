@@ -1,0 +1,26 @@
+# Secrets - NEVER commit
+garden_seed.txt
+*_seed.txt
+*.env
+*key*
+
+# Runtime state
+.dispenser_triggers.txt
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+*-env/
+
+# Backups
+*backup*
+*.bak
+*.before-*
+*.save*
+
+# OS
+.DS_Store
+Thumbs.db
